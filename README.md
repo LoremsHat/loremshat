@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hello! My name is LoremsHat 👋
 
-<!--
-**LoremsHat/loremshat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Let's learn!
 
-Here are some ideas to get you started:
+```
+At the moment I am using another Git server, and I have hidden almost all the repositories. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Please find me somewhere else.
+
+I'm hardly ever here
+```
+
+
+<img src="res/learn.png" alt="Screenshot" width="400">
